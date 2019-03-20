@@ -1,0 +1,1 @@
+[Template for Phase I Report (Software Requirement Specification)](http://www-cs.engr.ccny.cuny.edu/~csjie/322/spec_sample.pdf)

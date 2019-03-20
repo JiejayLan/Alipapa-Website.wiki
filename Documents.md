@@ -1,7 +1,9 @@
 ##### Feel free to add more documents to this page.
 
+### Documents provided by Professor
 * [Template for Phase I Report (Software Requirement Specification)](http://www-cs.engr.ccny.cuny.edu/~csjie/322/spec_sample.pdf)
+* [Full Project Requirement](https://drive.google.com/open?id=18CZxFZb71tgbZ1NwiceXC9BGc-5exJ1p)
 
-* [Meeting Minutes](https://drive.google.com/open?id=1UEPCEruWJcb9lI2R7wuDtkKHojMT3rqcATHllUXuXUs)
-
+### Documents provided by group member
 * [Summary for Project Requirement](https://drive.google.com/open?id=1wIGi0-7OntNZanGffNjdXqnKueRlD5gvXISrSHZOBo4)
+* [Meeting Minutes](https://drive.google.com/open?id=1UEPCEruWJcb9lI2R7wuDtkKHojMT3rqcATHllUXuXUs)

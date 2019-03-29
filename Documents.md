@@ -13,4 +13,7 @@
 * [Summary for Project Requirement](https://drive.google.com/open?id=1wIGi0-7OntNZanGffNjdXqnKueRlD5gvXISrSHZOBo4)
 * [Use-case Notes](https://drive.google.com/open?id=1wIGi0-7OntNZanGffNjdXqnKueRlD5gvXISrSHZOBo4)
 
+##resource
+* [Why Demoralize](https://www.youtube.com/watch?v=vKqXSZLLnHA)
+
 

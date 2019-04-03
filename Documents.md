@@ -4,7 +4,7 @@
 ### [Phase I Report](https://docs.google.com/document/d/1iDbIK6aoqT_dmaw1pL7WffLDxUTMrpBBLjBVxGzjGfw/edit?usp=sharing)
 
 ### Documents provided by Professor
-* [Full list of Project Requirement](https://drive.google.com/open?id=17H_bAbyhPWXrjukLtJoxTsAxz2_Dteoe)
+* [Full list of Project Requirement](https://drive.google.com/open?id=1GFMFxTHxRXdvscY5sRAoRL8ckC2TAkIM6nHHoMq9XrM)
 * [Template for Phase I Report (Software Requirement Specification)](http://www-cs.engr.ccny.cuny.edu/~csjie/322/spec_sample.pdf)
 
 ### Documents provided by group member

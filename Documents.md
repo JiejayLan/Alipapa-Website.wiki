@@ -6,7 +6,7 @@
 ### Documents provided by Professor
 * [Full list of Project Requirement](https://drive.google.com/open?id=1GFMFxTHxRXdvscY5sRAoRL8ckC2TAkIM6nHHoMq9XrM)
 * [Template for Phase I Report (Software Requirement Specification)](http://www-cs.engr.ccny.cuny.edu/~csjie/322/spec_sample.pdf)
-* [Template for Phase II Report](http://www-cs.engr.ccny.cuny.edu/~csjie/322/design.txt)
+* [Template for Phase II Report (Design Report)](http://www-cs.engr.ccny.cuny.edu/~csjie/322/design.txt)
 
 ### Documents provided by group member
 * [Use case checklist](https://drive.google.com/open?id=1GFMFxTHxRXdvscY5sRAoRL8ckC2TAkIM6nHHoMq9XrM)

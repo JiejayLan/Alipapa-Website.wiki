@@ -9,6 +9,7 @@
 * [Template for Phase II Report (Design Report)](http://www-cs.engr.ccny.cuny.edu/~csjie/322/design.txt)
 
 ### Documents provided by group member
+* [Use story modules] https://docs.google.com/document/d/1moIkJKCC4BUEDmTiMnTAN53is0wTNlnmH82DVQkg6fw/edit
 * [Use case checklist](https://drive.google.com/open?id=1GFMFxTHxRXdvscY5sRAoRL8ckC2TAkIM6nHHoMq9XrM)
 * [Meeting Minutes](https://drive.google.com/open?id=1UEPCEruWJcb9lI2R7wuDtkKHojMT3rqcATHllUXuXUs)
 * [Summary for Project Requirement](https://drive.google.com/open?id=1wIGi0-7OntNZanGffNjdXqnKueRlD5gvXISrSHZOBo4)

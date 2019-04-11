@@ -14,7 +14,7 @@
 * [Meeting Minutes](https://drive.google.com/open?id=1UEPCEruWJcb9lI2R7wuDtkKHojMT3rqcATHllUXuXUs)
 * [Summary for Project Requirement](https://drive.google.com/open?id=1wIGi0-7OntNZanGffNjdXqnKueRlD5gvXISrSHZOBo4)
 * [Use-case Notes](https://drive.google.com/open?id=1wIGi0-7OntNZanGffNjdXqnKueRlD5gvXISrSHZOBo4)
-
+* [sample phase II](https://drive.google.com/open?id=1ezfGMwE5fE8u3M-rU7VxcQC1spnr8J7Q)
 ## Resource
 * [Why Demoralize1](https://www.youtube.com/watch?v=vKqXSZLLnHA)
 * [Why Demoralize2](https://firebase.googleblog.com/2013/04/denormalizing-your-data-is-normal.html)

@@ -2,10 +2,10 @@
 ##### Please organize the documents in *alphabetical* order.
 ---
 
-### [Phase I Report](https://docs.google.com/document/d/1iDbIK6aoqT_dmaw1pL7WffLDxUTMrpBBLjBVxGzjGfw/edit?usp=sharing)
-### [Phase II Report](https://drive.google.com/open?id=1qtNFKp-U7LsAgadx1lC_z8kv2czvL4bNaJQRbuDEOpI)
+## [Phase I Report](https://docs.google.com/document/d/1iDbIK6aoqT_dmaw1pL7WffLDxUTMrpBBLjBVxGzjGfw/edit?usp=sharing)
+## [Phase II Report](https://drive.google.com/open?id=1qtNFKp-U7LsAgadx1lC_z8kv2czvL4bNaJQRbuDEOpI)
 
-
+---
 ### Documents provided by Professor
 ---
 * [Full list of Project Requirement](https://drive.google.com/open?id=1GFMFxTHxRXdvscY5sRAoRL8ckC2TAkIM6nHHoMq9XrM)
@@ -14,11 +14,12 @@
 
 ### Documents provided by group member
 ---
-* [User story modules](https://docs.google.com/document/d/1moIkJKCC4BUEDmTiMnTAN53is0wTNlnmH82DVQkg6fw/edit)
+* [Firebase Datatype List](https://drive.google.com/open?id=1blPwH157hZ8Pt4aiTBnWLw2Cn_CWUswxcLa4FPel9Xs)
 * [Use case checklist](https://drive.google.com/open?id=1GFMFxTHxRXdvscY5sRAoRL8ckC2TAkIM6nHHoMq9XrM)
 * [Meeting Minutes](https://drive.google.com/open?id=1UEPCEruWJcb9lI2R7wuDtkKHojMT3rqcATHllUXuXUs)
 * [Summary for Project Requirement](https://drive.google.com/open?id=1wIGi0-7OntNZanGffNjdXqnKueRlD5gvXISrSHZOBo4)
 * [Use-case Notes](https://drive.google.com/open?id=1wIGi0-7OntNZanGffNjdXqnKueRlD5gvXISrSHZOBo4)
+* [User story modules](https://docs.google.com/document/d/1moIkJKCC4BUEDmTiMnTAN53is0wTNlnmH82DVQkg6fw/edit)
 
 ## Resource
 * [Why Demoralize1](https://www.youtube.com/watch?v=vKqXSZLLnHA)

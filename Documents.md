@@ -21,7 +21,6 @@
 * [Use-case Notes](https://drive.google.com/open?id=1wIGi0-7OntNZanGffNjdXqnKueRlD5gvXISrSHZOBo4)
 
 ## Resource
----
 * [Why Demoralize1](https://www.youtube.com/watch?v=vKqXSZLLnHA)
 * [Why Demoralize2](https://firebase.googleblog.com/2013/04/denormalizing-your-data-is-normal.html)
 
